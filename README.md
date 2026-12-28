@@ -11,6 +11,7 @@ If you can't, lets get in contact and work it up together
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </div>
+<p><a href="https://github.com/Solrak97/Solrak97/blob/main/Luis_Quesada_CV.pdf">📄 Curriculum Vitae (PDF)</a></p>
 </div>
 
 # AoC-2024
